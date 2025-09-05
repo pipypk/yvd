@@ -1,0 +1,15 @@
+{
+    "requests": {},
+    "cooldowns": {},
+    "carts": {
+        "852860162166489119": [
+            {
+                "category": "weapon",
+                "item_id": "ak47",
+                "item_name": "АК-47",
+                "quantity": 2,
+                "added_at": "2025-09-04T23:52:35.279886"
+            }
+        ]
+    }
+}

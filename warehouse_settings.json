@@ -1,0 +1,12 @@
+{
+    "channels": {
+        "warehouse_requests": null,
+        "warehouse_applications": null,
+        "warehouse_audit": null
+    },
+    "roles": {
+        "warehouse_access": null,
+        "warehouse_management": null
+    },
+    "cooldown": 6
+}

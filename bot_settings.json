@@ -1,0 +1,16 @@
+{
+    "channels": {
+        "requests": 1401272012185276599,
+        "logs": 1401276964366712912,
+        "status": 1401272012185276599
+    },
+    "roles": {
+        "recruitment": null,
+        "hr_management": null,
+        "dismissal": null
+    },
+    "admins": [
+        852860162166489119
+    ],
+    "moderators": []
+}
